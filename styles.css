@@ -324,6 +324,13 @@ section {
   color: var(--secondary);
 }
 
+.intro-text strong,
+.intro-list strong,
+.contact-label strong {
+  font-weight: 400;
+  color: var(--primary);
+}
+
 .intro-list ul {
   list-style: circle;
   display: flex;
